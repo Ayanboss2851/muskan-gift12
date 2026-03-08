@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Muskan</title>
+
+<style>
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(120deg,#1a1a2e,#16213e,#0f3460);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* floating emoji animation */
+
+.emoji{
+position:fixed;
+bottom:-50px;
+font-size:30px;
+animation:floatUp 8s linear infinite;
+opacity:0.8;
+}
+
+@keyframes floatUp{
+0%{
+transform:translateY(0);
+opacity:0;
+}
+20%{opacity:1;}
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+
+/* container */
+
+.container{
+max-width:800px;
+margin:auto;
+padding:60px 20px;
+}
+
+.page{display:none;}
+.show{display:block;}
+
+button{
+padding:12px 28px;
+font-size:18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin-top:20px;
+background:#ff4d6d;
+color:white;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff1e4d;
+}
+
+/* story page */
+
+.story{
+text-align:left;
+line-height:1.8;
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- floating emojis -->
+<script>
+for(let i=0;i<15;i++){
+let e=document.createElement("div");
+e.className="emoji";
+e.innerHTML="🤲🏻";
+e.style.left=Math.random()*100+"%";
+e.style.animationDuration=(6+Math.random()*6)+"s";
+document.body.appendChild(e);
+}
+</script>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+
+<div id="page1" class="page show">
+
+<h1>Happy Birthday Muskan</h1>
+
+<p>
+On this beautiful day, I pray that Allah fills your life with happiness,
+peace, barakah, and endless success.
+</p>
+
+<p>
+Your smile has a way of making the world feel lighter,
+and your presence brings a calmness that words cannot describe.
+May Allah always protect you and guide your path.
+</p>
+
+<button onclick="showPage2()">Gift</button>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div id="page2" class="page">
+
+<h2>Your Dua</h2>
+
+<p style="font-size:22px;line-height:1.8">
+
+اللهم افتح لها أبواب الخير والنجاح  
+وارزقها السعادة والطمأنينة في قلبها  
+وحقق لها كل ما تتمنى  
+واجعل أيامها مليئة بالبركة والفرح  
+آمين
+
+</p>
+
+<p>May Allah open every door of goodness and success for you.</p>
+
+<button id="whyBtn" style="display:none;" onclick="showPage3()">Why You</button>
+
+</div>
+
+<!-- PAGE 3 -->
+
+<div id="page3" class="page">
+
+<h2>Why You</h2>
+
+<div class="story">
+
+<p>
+Sometimes I try to remember the exact moment when everything started,
+but love rarely begins with a loud announcement.
+For us, it started quietly.
+</p>
+
+<p>
+I still remember those days at tuition.
+Among so many people, somehow my eyes always noticed you first.
+At that time it was nothing special,
+just a simple feeling that you were different.
+</p>
+
+<p>
+Then came the days in the library.
+The quiet environment, the sound of turning pages,
+and occasionally seeing you there made those moments unforgettable.
+Sometimes we didn’t even talk much,
+but even a small conversation felt meaningful.
+</p>
+
+<p>
+Slowly those small moments started becoming memories.
+Your kindness, the way you spoke,
+the calmness in your personality,
+all of it started making a place in my heart.
+</p>
+
+<p>
+Without realizing it, those normal days
+turned into something much more beautiful.
+What began with simple meetings
+slowly grew into something deeper — our love story.
+</p>
+
+<p>
+And today when I look back,
+I understand that meeting you was never just a coincidence.
+You became someone who brought happiness,
+peace, and meaning into my life.
+</p>
+
+<p>
+So when someone asks me “Why you?”
+the answer is simple.
+Because among all the people I have met,
+you are the one who made my heart feel at home.
+</p>
+
+<p>
+And that is something truly rare.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function showPage2(){
+document.getElementById("page1").classList.remove("show");
+document.getElementById("page2").classList.add("show");
+
+/* show why button after delay */
+
+setTimeout(()=>{
+document.getElementById("whyBtn").style.display="inline-block";
+},4000);
+
+}
+
+function showPage3(){
+document.getElementById("page2").classList.remove("show");
+document.getElementById("page3").classList.add("show");
+}
+
+</script>
+
+</body>
+</html>
